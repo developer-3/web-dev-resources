@@ -8,6 +8,8 @@ A list of websites/resources useful for web development. Contributions welcome v
 
 ## Front End
 
+- [Common JSON Parse Errors and How to Fix Them](https://bestjson.com/learn/fix-json-parse-errors) - Examples of JSON quotes, commas, escaping, and reviewing repairs.
+
 - [Frontendmentor.io](https://www.frontendmentor.io)
 
 ## CSS
